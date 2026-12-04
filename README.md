@@ -15,5 +15,8 @@ Material de estudio y referencia para Acceso a Datos (2º DAM).
 - `mis-tareas/Tarea01` — persistencia con ficheros (JSON/XML)
 - `mis-tareas/Tarea02` — persistencia MySQL / JDBC
 
+### Feedback del profesor
+- `feedback-profesor/comentarios-tareas-anteriores.md` — notas y observaciones de tareas AD anteriores
+
 ## Autor
 Iván Martín Molina
